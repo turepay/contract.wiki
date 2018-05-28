@@ -1,0 +1,1 @@
+Turepay - New generation of super-payment, using DAG directed acyclic graph technology to make digital currency faster to pay
